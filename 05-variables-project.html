@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables</title>
+</head>
+
+<body>
+    <h1>Card Quantity</h1>
+    <button onclick="console.log('Card Quantity : ' + Quantity)">
+        Show Quantity
+    </button>
+    <button onclick="console.log('card Quantity : ' + (Quantity = Quantity + 1))">
+        Add to Cart
+    </button>
+    <button onclick="console.log(`Card Quantity : ${Quantity = Quantity + 2}`)">
+        +2
+    </button>
+    <button onclick="console.log(`card Quantity : ${Quantity = Quantity + 3}`)">
+        +3
+    </button>
+    <button onclick="console.log('cart was reset.'), console.log(`Card Quantity : ${Quantity = 0}`)">
+        Reset Cart
+    </button>
+    <button onclick="console.log(`Cart Qunatity : ${Quantity += 4}`)">
+        +4
+    </button>
+    <button onclick="console.log(`Cart Qunatity : ${Quantity += 5}`)">
+        +5
+    </button>
+    <button onclick="console.log(`Cart Qunatity : ${Quantity -= 1}`)">
+        Remove from cart
+    </button>
+    <button onclick="console.log(`Cart Qunatity : ${Quantity -= 2}`)">
+        -2
+    </button>
+    <button onclick="console.log(`Cart Qunatity : ${Quantity -= 3}`)">
+        -3
+    </button>
+    <script>
+        let Quantity = 0;
+
+    </script>
+</body>
+
+</html>
